@@ -1,4 +1,3 @@
-# OpCore-<br/>
 <div align="center">
   <h3 align="center">OpCore Simplify</h3>
 <p align="center">
