@@ -11,7 +11,6 @@
     <a href="#-贡献">贡献</a> •
     <a href="#-许可证">许可证</a> •
     <a href="#-致谢">致谢</a> •
-    <a href="#-联系方式">联系方式</a>
   </p>
   
   <p align="center">
@@ -25,7 +24,7 @@
 > 期待已久的 OpenCore Legacy Patcher 3.0.0 版本已经发布，为社区带来了对 **macOS Tahoe 26 的初步支持**！
 > 
 > 🚨 **请注意：**  
-> - 只有来自 （https://github.com/web-icestudio/OpCore-Simplify-Chinese） 仓库的 OpenCore-Patcher 3.0.0 **才支持** macOS Tahoe 26（含早期补丁）。
+> - 只有来自 （https://github.com/web-icestudio/OpCore-Simplify-Chinese ） 仓库的 OpenCore-Patcher 3.0.0 **才支持** macOS Tahoe 26（含早期补丁）。
 > - 官方的 Dortania 发布版本或旧版补丁**无法用于** macOS Tahoe 26。
 
 > [!WARNING]
