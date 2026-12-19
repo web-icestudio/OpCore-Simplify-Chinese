@@ -15,7 +15,7 @@
   </p>
   
   <p align="center">
-    <a href="https://trendshift.io/repositories/15410" target="_blank"><img src="https://trendshift.io/api/badge/repositories/15410" alt="lzhoang2801%2FOpCore-Simplify | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+    <a href="https://trendshift.io/repositories/15410" target="_blank"><img src="https://trendshift.io/api/badge/repositories/15410" alt="ICE Studio%2FOpCore-Simplify | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
   </p>
 </div>
 
@@ -25,7 +25,7 @@
 > 期待已久的 OpenCore Legacy Patcher 3.0.0 版本已经发布，为社区带来了对 **macOS Tahoe 26 的初步支持**！
 > 
 > 🚨 **请注意：**  
-> - 只有来自 [lzhoang2801/OpenCore-Legacy-Patcher](https://github.com/lzhoang2801/OpenCore-Legacy-Patcher/releases/tag/3.0.0) 仓库的 OpenCore-Patcher 3.0.0 **才支持** macOS Tahoe 26（含早期补丁）。
+> - 只有来自（https://github.com/web-icestudio/OpCore-Simplify-Chinese）仓库的 OpenCore-Patcher 3.0.0 **才支持** macOS Tahoe 26（含早期补丁）。
 > - 官方的 Dortania 发布版本或旧版补丁**无法用于** macOS Tahoe 26。
 
 > [!WARNING]
@@ -91,7 +91,7 @@
 ## 🚀 **使用方法**
 
 1. **下载 OpCore Simplify**：
-   - 点击 **Code** → **Download ZIP**，或通过此 [链接](https://github.com/firste2026/OpCore-Simplify-Chinese/archive/refs/heads/main.zip) 直接下载。  
+   - 点击 **Code** → **Download ZIP**，或通过此 [链接] 直接下载。  
    - 将下载的 ZIP 文件解压到所需位置。
 
    ![下载 OpCore Simplify](images/0.png)
@@ -105,7 +105,7 @@
 
 3. **选择硬件报告**：
    - 在 Windows 上，将有一个选项 `E. Export hardware report`（导出硬件报告）。建议在构建时使用此选项以获得最佳的硬件配置和 BIOS 效果。
-   - 或者，使用 [**Hardware Sniffer**](https://github.com/lzhoang2801/Hardware-Sniffer) 创建 `Report.json` 和 ACPI 转储以进行手动配置。
+   - 或者，使用 [**Hardware Sniffer**]创建 `Report.json` 和 ACPI 转储以进行手动配置。
 
    ![选择硬件报告](images/2.png)
 
@@ -156,10 +156,10 @@
 
 ## 🙌 **致谢**
 
-- [OpenCorePkg](https://github.com/acidanthera/OpenCorePkg) 和 [kexts](https://github.com/lzhoang2801/OpCore-Simplify/blob/main/Scripts/datasets/kext_data.py) – 本项目的核心支柱。
+- [OpenCorePkg](https://github.com/acidanthera/OpenCorePkg) 
 - [SSDTTime](https://github.com/corpnewt/SSDTTime) – SSDT 补丁工具。
 
-## 📞 **联系方式**
 
-> QQ 3314967083 &nbsp;&middot;&nbsp;
-> 邮箱：3314967083@qq.com
+
+
+
